@@ -64,3 +64,7 @@
 - **Run linting**: `uv run ruff check`
 - **Run type checking**: `uv run pyright`
 - **Build CSS**: `./tailwindcss -i src/wms/static/input.css -o src/wms/static/output.css --minify`
+
+## Reports
+
+- **Report at PR open**: When you implement a unit of work, write your report and commit it to your branch before you open the pull request, not after. Copy `reports/TEMPLATE.md` to `reports/<N>-NN-<slug>.md`, named to match your prompt in `prompts/`, and fill in Part 1 only; the reviewer writes Part 2. Include the verbatim output of every check you ran, including failures. A pull request without its report is incomplete.
