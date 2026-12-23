@@ -210,3 +210,11 @@ __marimo__/
 *.db
 *.sqlite
 requirements.txt
+
+# Agent workflow runtime state
+.dispatch-state.json
+.claude/.watch-heartbeat
+.claude/.watch-status.json
+.claude/.open-pr-cache
+.claude/.watch-polls-cache
+gathered_support_files/
