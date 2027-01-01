@@ -46,7 +46,7 @@ async def print_studio(
 async def create_batch(
     request: Request,
     batch_name: Annotated[str, Form()],
-    mission_ids: Annotated[List[str], Form()] = [],
+    mission_ids: Annotated[List[str], Form(default_factory=list)],
     db: AsyncSession = Depends(get_db),
 ) -> HTMLResponse:
     """Create a new batch from selected missions."""
